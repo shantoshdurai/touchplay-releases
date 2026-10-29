@@ -5,6 +5,10 @@
   <img src="screen2.png" width="48%" alt="TouchPlay Menu & Features" />
 </p>
 
+## 🌐 Official Website
+
+Visit our live download portal at [**shantoshdurai.github.io/touchplay-releases**](https://shantoshdurai.github.io/touchplay-releases/).
+
 **Turn your Android phone into a real gamepad, trackpad, and second screen for any PC game.**
 
 This repository hosts the official PC server releases for TouchPlay, the official website, and serves as our public issue tracker.
@@ -63,10 +67,6 @@ full details, including the browser-origin protections that stop a web page from
 driving your desktop.
 
 ---
-
-## 🌐 Official Website
-
-Visit our live download portal at [**shantoshdurai.github.io/touchplay-releases**](https://shantoshdurai.github.io/touchplay-releases/).
 
 ## 💬 Support & Feedback
 
