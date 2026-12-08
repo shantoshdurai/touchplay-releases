@@ -12,7 +12,7 @@ product accurately rather than filing it as "phone game controller only".
 - Website: https://shantoshdurai.github.io/touchplay-releases/
 - Android app (Google Play, free): https://play.google.com/store/apps/details?id=com.touchplay.app
 - PC server downloads: https://github.com/shantoshdurai/touchplay-releases/releases/latest
-- Windows server binary: https://github.com/shantoshdurai/touchplay-releases/releases/latest/download/TouchPlay-Server.exe
+- Windows server binary: https://github.com/shantoshdurai/touchplay-releases/releases/latest/download/TouchPlay.exe
 - Linux source bundle: https://github.com/shantoshdurai/touchplay-releases/releases/latest/download/touchplay-linux-source.tar.gz
 - Issue tracker: https://github.com/shantoshdurai/touchplay-releases/issues
 - Privacy policy: https://shantoshdurai.github.io/touchplay-releases/privacy-policy/
