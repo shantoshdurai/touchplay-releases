@@ -6,19 +6,19 @@
      rather than reflowing into a different design, so the page looks like
      itself everywhere. -->
 <meta name="viewport" content="width=640">
-<title>TouchPlay &mdash; Bluetooth PC Gamepad, Trackpad &amp; Second Screen for Android</title>
-<meta name="description" content="Turn your Android phone into a low-latency Bluetooth PC gamepad, mouse &amp; keyboard with no PC app needed — or use the free Windows/Linux PC server for 8-player Xbox co-op, second screen, file transfer &amp; webcam.">
-<meta property="og:title" content="TouchPlay: phone as PC gamepad, trackpad and second screen">
-<meta property="og:description" content="Wireless gamepad for 8 players, precision trackpad, keyboard, screen mirror, virtual second screen, file transfer, virtual webcam and projector, all from your Android phone. Free PC server for Windows and Linux.">
+<title>TouchPlay &mdash; Cloud &amp; PC Controller, Bluetooth Gamepad &amp; 2nd Screen for Android</title>
+<meta name="description" content="TouchPlay turns your Android phone into a Cloud &amp; PC controller: low-latency Bluetooth &amp; Wi-Fi/USB gamepad for Windows and Linux, virtual controller overlay for cloud gaming, trackpad, keyboard, second screen, file transfer &amp; webcam. Free, no ads, no TouchPlay account.">
+<meta property="og:title" content="TouchPlay &mdash; Cloud &amp; PC Controller for Android, Windows &amp; Linux">
+<meta property="og:description" content="Cloud &amp; PC controller for Android: 8-player Wi-Fi/USB gamepad, direct Bluetooth HID controller, optional cloud gaming overlay, trackpad, keyboard, second screen, file transfer &amp; webcam. Free PC server for Windows and Linux.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://shantoshdurai.github.io/touchplay-releases/">
 <meta property="og:image" content="https://shantoshdurai.github.io/touchplay-releases/screen1.png">
 <meta property="og:site_name" content="TouchPlay">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="TouchPlay: phone as PC gamepad, trackpad and second screen">
-<meta name="twitter:description" content="Wireless gamepad, trackpad, keyboard, second screen, file transfer and webcam for your PC, from your Android phone.">
+<meta name="twitter:title" content="TouchPlay &mdash; Cloud &amp; PC Controller for Android, Windows &amp; Linux">
+<meta name="twitter:description" content="Android cloud &amp; PC controller: Bluetooth &amp; Wi-Fi/USB gamepad, virtual cloud gaming overlay, trackpad, keyboard, second screen, file transfer and webcam.">
 <meta name="twitter:image" content="https://shantoshdurai.github.io/touchplay-releases/screen1.png">
-<meta name="keywords" content="phone as bluetooth controller for pc, bluetooth gamepad android pc, touchplay, android pc controller no pc app, wireless gamepad pc, steam input android bluetooth, phone as second screen, phone as trackpad, phone as webcam, xbox 360 controller emulator, 8 player co-op controller">
+<meta name="keywords" content="touchplay, cloud and pc controller, xb remote play controller, xb cloud controller, xbox cloud phone controller, cloud controller mobile, cloud gaming controller android, virtual xbox controller android, xcloud touch controller, geforce now mobile gamepad, amazon luna touch controller, on screen controller cloud gaming, phone as pc controller, phone as bluetooth controller for pc, bluetooth gamepad android pc, android pc controller no pc app, wireless gamepad windows linux, custom controller layout android, steam input android bluetooth, phone as second screen, phone as trackpad, phone as webcam, 8 player co-op pc controller">
 <link rel="canonical" href="https://shantoshdurai.github.io/touchplay-releases/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -167,6 +167,8 @@
   .faq details[open] summary::before{content:"\2013"}
   .faq p{margin:9px 0 0;font-size:12px;line-height:1.6;color:var(--muted)}
   .faq code{font-size:11.5px;color:var(--ink)}
+  .disclaimer{margin-top:14px;font-size:11px;color:var(--faint);opacity:.72;line-height:1.5}
+  @media (prefers-reduced-motion:reduce){
     .rise{animation:none;opacity:1;transform:none}
     .dust{display:none}
   }
@@ -177,20 +179,21 @@
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "TouchPlay",
-        "alternateName": "TouchPlay PC Controller",
+        "alternateName": ["TouchPlay Cloud & PC Controller", "TouchPlay PC Controller"],
         "applicationCategory": "GameApplication",
-        "applicationSubCategory": "Remote control and virtual gamepad",
-        "operatingSystem": "Windows 10, Windows 11, Linux",
-        "softwareVersion": "1.9.1",
+        "applicationSubCategory": "Cloud & PC virtual gamepad and remote controller",
+        "operatingSystem": "Android, Windows 10, Windows 11, Linux",
+        "softwareVersion": "1.9.2",
         "url": "https://shantoshdurai.github.io/touchplay-releases/",
         "downloadUrl": "https://github.com/shantoshdurai/touchplay-releases/releases/latest/download/TouchPlay.exe",
         "installUrl": "https://play.google.com/store/apps/details?id=com.touchplay.app",
         "isAccessibleForFree": true,
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "description": "TouchPlay turns an Android phone into a wireless PC gamepad, precision trackpad, keyboard, second screen, file transfer tool, virtual webcam and projector. Connect over direct Bluetooth (no PC app needed, up to 4 players) or use the free PC server for Windows 10/11 and Linux for 8-player Xbox/DS4 co-op, rumble, screen mirror, and custom layouts.",
+        "description": "TouchPlay turns an Android phone into a Cloud & PC controller: wireless PC gamepad, Bluetooth HID controller, optional cloud gaming virtual controller overlay, precision trackpad, keyboard, second screen, file transfer tool, virtual webcam and projector. Free PC server for Windows 10/11 and Linux with 8-player co-op, rumble, and shareable custom layouts.",
         "featureList": [
           "Direct Bluetooth HID controller mode (Gamepad, Mouse & Keyboard — no PC app needed, up to 4 players)",
-          "Wireless gamepad for up to 8 players over Wi-Fi / USB (4 Xbox 360 pads, 4 DualShock 4 pads)",
+          "Wireless PC gamepad for up to 8 players over Wi-Fi / USB (4 Xbox 360 pads, 4 DualShock 4 pads)",
+          "Optional Cloud Gaming virtual controller overlay with custom layouts and haptic rumble (direct to official cloud platforms in Android WebView)",
           "Precision trackpad with two-finger scroll and pinch zoom",
           "On-screen keyboard and floating mini-keyboard for PC text entry",
           "Screen mirror from PC to phone",
@@ -198,10 +201,10 @@
           "Two-way file transfer between phone and PC",
           "Virtual webcam: phone camera as a PC webcam for OBS, Zoom, Discord",
           "Projector: phone screen shown in a PC window",
-          "Per-game layouts including a Forza Horizon steering wheel and tilt steering",
-          "Custom drag-and-drop layout editor with shareable layout codes",
-          "Connection over Wi-Fi LAN or a USB cable",
-          "Haptic rumble forwarded from the game to the phone"
+          "Per-game layouts including a steering wheel, tilt steering, and combo buttons",
+          "Custom drag-and-drop layout editor with shareable layout codes and volume-key remapping",
+          "Connection over Wi-Fi LAN, USB cable, or Bluetooth",
+          "Haptic rumble forwarded from games to the phone"
         ],
         "sameAs": [
           "https://play.google.com/store/apps/details?id=com.touchplay.app",
@@ -239,8 +242,13 @@
           },
           {
             "@type": "Question",
-            "name": "Is TouchPlay free, and does it need an account?",
-            "acceptedAnswer": { "@type": "Answer", "text": "It is free, with no account, no sign-in and no cloud. Controller input, screen frames and files travel only between the phone and the user's own PC on the local network." }
+            "name": "Can I use TouchPlay for cloud gaming without a PC?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Alongside PC Wi-Fi/USB and Bluetooth modes, TouchPlay includes an optional Cloud Gaming mode that opens supported cloud gaming websites directly in Android's browser with your TouchPlay controller layouts and haptic rumble. TouchPlay has no servers and never reads or stores your cloud logins." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is TouchPlay free, and does it collect my data?",
+            "acceptedAnswer": { "@type": "Answer", "text": "TouchPlay is completely free with no TouchPlay account, no ads, and no tracking. PC and Bluetooth modes run 100% locally between your phone and PC, and optional Cloud Gaming connects directly to official cloud websites on your device without TouchPlay seeing your login or data." }
           },
           {
             "@type": "Question",
@@ -269,8 +277,8 @@
   <h1 class="rise" style="animation-delay:.14s">Get TouchPlay<br><em id="hero-os">for PC</em></h1>
 
   <p class="sub rise" style="animation-delay:.22s">
-    Turn your Android phone into a real controller, trackpad, and second screen.
-    High-performance native support for both Windows and Linux.
+    Cloud &amp; PC controller for Android &mdash; wireless gamepad, trackpad, and second screen.
+    Free native PC server for Windows and Linux.
   </p>
 
   <!-- OS Segmented Switcher -->
@@ -338,7 +346,7 @@
   <section class="rise" style="animation-delay:.38s;margin-top:34px;text-align:center">
     <h2 style="font-size:15px;font-weight:600;margin:0 0 6px">The phone app</h2>
     <p class="sub" style="font-size:12.5px;margin:0 0 14px">
-      TouchPlay for Android is distributed only through Google Play &mdash; updates arrive there automatically.
+      Cloud &amp; PC controller on Google Play &mdash; play over Wi-Fi/USB, direct Bluetooth, or optional Cloud Gaming mode with no PC required.
     </p>
     <a class="pill" href="https://play.google.com/store/apps/details?id=com.touchplay.app"
        target="_blank" rel="noopener">
@@ -394,8 +402,11 @@
         <details><summary>Does it work over a USB cable?</summary>
           <p>Yes, and it is the lowest-latency option (under 1&nbsp;ms). Turn on USB tethering and the app connects over the cable instead of Wi-Fi, which is useful on crowded networks.</p></details>
 
-        <details><summary>Is TouchPlay free, and does it need an account?</summary>
-          <p>It is free and there is no account, no sign-in, and no cloud. Your controller input, screen frames and files travel only between your phone and your own PC on your local network.</p></details>
+        <details><summary>Can I use TouchPlay for cloud gaming without a PC?</summary>
+          <p>Yes. Alongside PC Wi-Fi/USB and Bluetooth modes, TouchPlay includes an optional Cloud Gaming mode that opens supported cloud gaming websites directly in Android's browser with your custom controller layouts and rumble. Your sign-in stays directly between you and that platform &mdash; TouchPlay never sees or stores your login.</p></details>
+
+        <details><summary>Is TouchPlay free, and does it collect my data?</summary>
+          <p>TouchPlay is free with no TouchPlay account, no ads, and no tracking. PC and Bluetooth modes run 100% locally between your phone and your PC, and optional Cloud Gaming connects directly to official cloud websites on your device with no TouchPlay server in between.</p></details>
 
         <details><summary>Can I build my own controller layout?</summary>
           <p>Yes. The built-in editor lets you add, drag, resize, rename and delete any button, stick, trigger, D-pad or mouse pad, bind each one to a gamepad button, keyboard key or mouse action, and save it as your own layout. Layouts can be shared as a text code.</p></details>
@@ -412,6 +423,7 @@
     <a href="https://github.com/shantoshdurai/touchplay-releases/issues">💬 Help &amp; Issues</a><i>&middot;</i>
     <a href="privacy-policy/">🔒 Privacy</a>
   </footer>
+  <p class="disclaimer">Independent app. Not affiliated with or endorsed by Microsoft, Xbox, NVIDIA, or Amazon. All trademarks belong to their respective owners.</p>
 </main>
 
 <div class="toast" id="toast">Link copied</div>

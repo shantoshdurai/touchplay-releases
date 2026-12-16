@@ -9,7 +9,7 @@
 
 Visit our live download portal at [**shantoshdurai.github.io/touchplay-releases**](https://shantoshdurai.github.io/touchplay-releases/).
 
-**Turn your Android phone into a real gamepad, trackpad, and second screen for any PC game.**
+**TouchPlay — Cloud & PC Controller for Android. Turn your phone into a wireless PC gamepad, Bluetooth controller, optional cloud gaming controller, trackpad, and second screen.**
 
 This repository hosts the official PC server releases for TouchPlay, the official website, and serves as our public issue tracker.
 
@@ -22,8 +22,10 @@ This repository hosts the official PC server releases for TouchPlay, the officia
 **[Get TouchPlay on Google Play](https://play.google.com/store/apps/details?id=com.touchplay.app)**
 
 The Android app is distributed **only** through Google Play. There is no APK
-download here — Play handles the install and every future update. The app also
-tells you inside when a new version is available.
+download here — Play handles the install and every future update. Alongside PC
+Wi-Fi/USB and Bluetooth modes, the app also includes an optional Cloud Gaming
+controller mode (no PC required; connects directly to official cloud platforms
+on-device with zero TouchPlay data collection).
 
 ---
 
@@ -59,12 +61,11 @@ Both platforms support **8 players**: slots 1-4 appear as Xbox 360 pads, and slo
 
 ---
 
-## 🔒 A note on networking
+## 🔒 Privacy & Networking
 
-TouchPlay has **no authentication**. It trusts your local network. Don't run the
-server on shared or public Wi-Fi. See `server/README.md` in the source for the
-full details, including the browser-origin protections that stop a web page from
-driving your desktop.
+TouchPlay collects **no personal data**, has **no TouchPlay accounts**, and has **no backend servers**.
+- **PC Wi-Fi/USB & Bluetooth:** 100% local between your phone and your PC. The PC server has **no authentication** and trusts your local network — don't run it on shared or public Wi-Fi.
+- **Cloud Gaming (optional):** Opens official third-party cloud gaming websites directly in Android's browser so you can use TouchPlay's controller overlay. TouchPlay never reads or stores your logins or cookies. Independent app, not affiliated with Microsoft/Xbox, NVIDIA, or Amazon. See our [Privacy Policy](https://shantoshdurai.github.io/touchplay-releases/privacy-policy/).
 
 ---
 
