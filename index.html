@@ -248,7 +248,7 @@
           {
             "@type": "Question",
             "name": "Is TouchPlay free, and does it collect my data?",
-            "acceptedAnswer": { "@type": "Answer", "text": "TouchPlay is completely free with no TouchPlay account, no ads, and no tracking. PC and Bluetooth modes run 100% locally between your phone and PC, and optional Cloud Gaming connects directly to official cloud websites on your device without TouchPlay seeing your login or data." }
+            "acceptedAnswer": { "@type": "Answer", "text": "TouchPlay is completely free with no TouchPlay account and no ads. PC and Bluetooth gameplay, streams, camera, and files run 100% locally between your phone and PC, and optional Cloud Gaming never exposes your logins to TouchPlay. TouchPlay uses anonymous Google Firebase Analytics and Crashlytics diagnostics solely to fix crashes and improve setup reliability." }
           },
           {
             "@type": "Question",
@@ -258,7 +258,7 @@
           {
             "@type": "Question",
             "name": "Which operating systems does the PC server run on?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Windows 10 and 11, and Linux distributions with /dev/uinput (Arch, Ubuntu, Fedora and others). The phone app requires Android 8.0 or newer." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Windows 10 and 11, and Linux distributions with /dev/uinput (Arch, Ubuntu, Fedora and others). The phone app requires Android 7.0 or newer (Bluetooth HID mode requires Android 9+)." }
           }
         ]
       }
@@ -310,9 +310,10 @@
 
     <section class="steps">
       <h2>How to run on Windows</h2>
-      <div class="step"><span>1</span><p>Run <b>TouchPlay.exe</b> (runs straight away, no installer needed; ViGEmBus bundled).</p></div>
-      <div class="step"><span>2</span><p>If Windows SmartScreen appears, click <b>More info</b> &rarr; <b>Run anyway</b>.</p></div>
-      <div class="step"><span>3</span><p>Open TouchPlay on your phone &mdash; it finds your PC automatically!</p></div>
+      <div class="step"><span>1</span><p><b>Browser blocked the download?</b> Chrome &amp; Edge flag new unsigned indie <code>.exe</code> files. Click the download arrow &rarr; <b>Keep</b> (or <b>Keep anyway</b>) to save <b>TouchPlay.exe</b>.</p></div>
+      <div class="step"><span>2</span><p>Run <b>TouchPlay.exe</b> (portable, no installer; ViGEmBus bundled). If Windows SmartScreen appears, click <b>More info</b> &rarr; <b>Run anyway</b>.</p></div>
+      <div class="step"><span>3</span><p>Open TouchPlay on your phone &mdash; it finds your PC automatically over Wi-Fi or USB!</p></div>
+      <div class="step"><span>?</span><p><b>Gamepad still not responding after driver install?</b> Restart your PC once. On Windows 11, if ViGEmBus is still blocked, open <b>Windows Security &rarr; Device security &rarr; Core isolation</b> and check Memory integrity, or verify release checksums on <a href="https://github.com/shantoshdurai/touchplay-releases/releases/latest" style="color:var(--accent)">GitHub Releases</a>.</p></div>
     </section>
   </div>
 
