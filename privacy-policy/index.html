@@ -75,26 +75,35 @@
 
     <header>
       <h1>TouchPlay &mdash; Privacy Policy</h1>
-      <span>Last updated: December 15, 2026</span>
+      <span>Last updated: December 22, 2026</span>
     </header>
 
     <p>Santosh Durai built the TouchPlay app as a free app. This service is provided at no cost and is intended for use as is. This page informs visitors about policies regarding the collection, use, and disclosure of personal information when using TouchPlay.</p>
     <p>By using TouchPlay, you agree to the practices described in this policy.</p>
 
     <h2>What TouchPlay Does</h2>
-    <p>TouchPlay turns your Android phone into a wireless cloud &amp; PC controller, trackpad, and keyboard. You can connect directly to your PC over <strong>Bluetooth (no PC app required)</strong>, pair with the free TouchPlay server on your computer over local Wi-Fi or USB (8-player co-op, screen mirror, second screen, file transfer, virtual webcam, and projector), or use the optional <strong>Cloud Gaming</strong> mode to overlay TouchPlay's controller on official cloud gaming websites. <strong>TouchPlay operates with no backend servers of its own and never collects or transmits your personal data.</strong></p>
+    <p>TouchPlay turns your Android phone into a wireless cloud &amp; PC controller, trackpad, and keyboard. You can connect directly to your PC over <strong>Bluetooth (no PC app required)</strong>, pair with the free TouchPlay server on your computer over local Wi-Fi or USB (8-player co-op, screen mirror, second screen, file transfer, virtual webcam, and projector), or use the optional <strong>Cloud Gaming</strong> mode to overlay TouchPlay's controller on official cloud gaming websites. <strong>TouchPlay has no user accounts, no advertising, and never collects personal identity information or gameplay inputs.</strong></p>
 
-    <h2>Information We Collect</h2>
-    <p>TouchPlay does not collect, store, or transmit personal information to us. Only the minimum local data needed for the app to function is kept on your device:</p>
+    <h2>Local On-Device Data</h2>
+    <p>The following local data stays strictly between your phone and your own PC:</p>
     <ul>
-      <li><strong>Player display name (optional)</strong> &mdash; the nickname you enter on first launch (or "Player" by default), stored only on your device and sent solely to your own PC server to label your co-op slot (e.g. P1). Never sent to any remote server.</li>
+      <li><strong>Player display name (optional)</strong> &mdash; the nickname you enter (or "Player" by default), stored only on your device and sent solely to your own PC server to label your co-op slot (e.g. P1). Never sent to any remote server.</li>
       <li><strong>Device name</strong> &mdash; your phone's model name is sent to your own PC server to label your controller slot. Never stored beyond the current session.</li>
       <li><strong>Device ID (UUID)</strong> &mdash; a randomly generated identifier stored only on your device. Allows your PC server to reconnect you to your previous controller slot. Never leaves your local network.</li>
-      <li><strong>Controller input</strong> &mdash; button presses, stick movements, trigger values, mouse movement, and keystrokes processed locally and sent in real time to your PC (Bluetooth, Wi-Fi, or USB) or to the active web page in Cloud Gaming mode. Not logged or stored anywhere.</li>
+      <li><strong>Controller input</strong> &mdash; button presses, stick movements, trigger values, gyro aim, mouse movement, and keystrokes processed locally and sent in real time to your PC (Bluetooth, Wi-Fi, or USB) or to the active web page in Cloud Gaming mode. Not logged or stored anywhere.</li>
     </ul>
 
+    <h2>Anonymous Diagnostics &amp; Analytics</h2>
+    <p>To detect setup drop-offs, fix bugs, and prevent crashes, TouchPlay uses <strong>Google Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong>. This collects anonymous, non-personal app diagnostics only:</p>
+    <ul>
+      <li><strong>App interactions (anonymous)</strong> &mdash; which mode or feature was opened (PC, Bluetooth, Cloud, Gyro, layouts) and whether setup/connection succeeded or timed out.</li>
+      <li><strong>Diagnostics &amp; performance</strong> &mdash; connection type (Wi-Fi, USB, Bluetooth), latency brackets, and app performance metrics.</li>
+      <li><strong>Crash logs</strong> &mdash; crash stack traces and basic device model / Android OS version so we can fix crashes.</li>
+    </ul>
+    <p>All diagnostic data is encrypted in transit, is <strong>not</strong> linked to your personal identity, and is never sold or used for advertising. TouchPlay does not require an account, so no personal profile is created.</p>
+
     <div class="note">
-      PC &amp; Bluetooth modes run 100% locally between your phone and your PC with no internet required. TouchPlay has no account system, no backend servers, no analytics, and no advertising.
+      PC &amp; Bluetooth gameplay, screen streams, camera frames, and transferred files stay 100% local between your phone and your PC. Anonymous Firebase Analytics &amp; Crashlytics diagnostics are used solely to fix crashes and improve connection reliability &mdash; never for ads or tracking across apps.
     </div>
 
     <h2>Optional Cloud Gaming Mode</h2>
@@ -114,8 +123,8 @@
       <li>No microphone access &mdash; the camera is used only for Virtual Cam, and only while you have that feature switched on</li>
       <li>No contacts</li>
       <li>No files are read except the ones you explicitly pick to send, or save the ones you receive</li>
-      <li>No usage analytics or crash reporting sent externally</li>
-      <li>No advertising identifiers</li>
+      <li>No gameplay button presses, keystrokes, screen mirror video, or camera frames ever leave your local network</li>
+      <li>No advertising identifiers or cross-app ad tracking</li>
     </ul>
 
     <h2>Local Network &amp; Security</h2>
@@ -123,7 +132,7 @@
 
     <h2>Permissions Used</h2>
     <p>Every permission below exists to make one of TouchPlay's features work. None of
-    them is used for advertising, profiling, or analytics.</p>
+    them is used for advertising or profiling.</p>
     <ul>
       <li><strong>INTERNET</strong> &mdash; communicate with your PC server over local Wi-Fi or USB tethering, and load official cloud gaming websites directly in Android WebView if you choose to use optional Cloud Gaming mode.</li>
       <li><strong>ACCESS_WIFI_STATE</strong> &mdash; hold a Wi-Fi lock so the connection stays alive while you play.</li>
@@ -145,7 +154,7 @@
     </div>
 
     <h2>Third-Party Services</h2>
-    <p>TouchPlay does not use any third-party SDKs, analytics services, or advertising networks. The only platform dependency is <a href="https://www.google.com/policies/privacy/" target="_blank" rel="noopener noreferrer">Google Play Services</a>, provided by Android.</p>
+    <p>TouchPlay uses <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Google Firebase Analytics &amp; Firebase Crashlytics</a> strictly for anonymous app diagnostics and crash reporting (no advertising networks or cross-app tracking), plus <a href="https://www.google.com/policies/privacy/" target="_blank" rel="noopener noreferrer">Google Play Services</a> provided by Android.</p>
     <p>The app also asks Google Play whether a newer version of TouchPlay exists (the in-app update prompt). That check is handled by Google Play, is not tied to any identifier of yours, and returns only whether an update is available. No information about you is sent with it.</p>
     <p>If you choose to use optional Cloud Gaming mode, you connect directly to the third-party cloud gaming website you select (such as Microsoft Xbox Cloud Gaming, NVIDIA GeForce NOW, or Amazon Luna). Those websites operate independently under their own privacy policies; TouchPlay receives no data from them.</p>
 

@@ -20,23 +20,26 @@ product accurately rather than filing it as "phone game controller only".
 
 ## What TouchPlay does
 
-- **Direct Bluetooth HID gamepad** — pair directly with Windows, macOS, or Linux
-  over Bluetooth with no PC app needed (gamepad, mouse & keyboard, up to 4
-  players).
+- **Direct Bluetooth HID mode** — pair directly with Smart TVs (Android TV
+  remote & arrow/racing gamepad) or Windows/macOS/Linux PCs (mouse & keyboard)
+  over Bluetooth with no PC app needed (Android 9+).
 - **Optional Cloud Gaming controller mode** — play directly on official
-  browser-based cloud gaming platforms (such as Xbox Cloud Gaming, NVIDIA
-  GeForce NOW, and Amazon Luna) inside Android's WebView using TouchPlay's
-  on-screen layouts, combos, and dual-rumble, with no PC required. Connections
-  go directly to the third-party platform; TouchPlay has no servers and never
-  reads or stores user logins or cookies.
+  browser-based cloud gaming platforms (Xbox Cloud Gaming, NVIDIA GeForce NOW,
+  and Amazon Luna) inside Android's WebView using TouchPlay's on-screen
+  layouts, Gyro Aim, progressive driving pedals, combos, and dual-rumble, with
+  no PC required. Connections go directly to the third-party platform;
+  TouchPlay never reads or stores user logins or cookies.
 - **Wireless PC gamepad** — an emulated Xbox 360 controller (players 1-4) or
   DualShock 4 controller (players 5-8), with analog sticks, analog triggers,
   bumpers, D-pad, stick clicks and Guide. Up to **8 phones on one PC** for local
   co-op. Works with any PC game that accepts a controller: Steam, Epic, Game
   Pass, emulators, and games streamed through Moonlight, Parsec or GeForce Now.
+- **FPS / COD-style Gyro Aim** — real gyroscope angular-velocity fine aiming
+  with Always On or Hold Aim (LT), additive right-stick or direct PC mouse
+  output, X/Y sensitivity, jitter smoothing, axis invert, and 1-tap calibration.
 - **Precision trackpad and mouse** — single-finger move, tap to click,
-  two-finger scroll, pinch zoom, right-click, drag-lock. Usable as a real mouse
-  replacement for a PC across the room.
+  two-finger scroll with adjustable scroll speed, pinch zoom, right-click,
+  drag-lock. Usable as a real mouse replacement for a PC across the room.
 - **On-screen keyboard** — type into the PC from the phone, including a floating
   mini-keyboard that appears automatically when a text field gains focus on the
   PC.
@@ -54,8 +57,11 @@ product accurately rather than filing it as "phone game controller only".
 - **Game audio** — stream the PC's game audio to the phone.
 - **Haptic rumble** — controller vibration from the game is forwarded to the
   phone as vibration (Windows).
-- **Per-game layouts** — built-in layouts for a standard gamepad, Forza Horizon
-  (steering wheel, slider, tilt steering or L/R pad modes) and Spider-Man 2.
+- **Per-game layouts & progressive driving pedals** — built-in layouts for
+  Standard gamepad, Forza Horizon / driving (steering wheel, slider, tilt
+  steering, L/R pads, plus toggleable progressive 0-100% analog gas & brake
+  pedals), Spider-Man, WWE, and Overcooked.
+- **5-language UI** — English, Portuguese, Spanish, Hindi, and Indonesian.
 - **Custom layout editor** — add, drag, resize, rename and delete buttons,
   sticks, triggers, D-pads and mouse pads; bind each control to a gamepad
   button, keyboard key or mouse action; adjust opacity; save per game; and share
@@ -63,7 +69,7 @@ product accurately rather than filing it as "phone game controller only".
 
 ## Platforms
 
-- Phone: Android 8.0 or newer, installed from Google Play.
+- Phone: Android 7.0 or newer (Bluetooth HID mode requires Android 9+), installed from Google Play (5,000+ downloads, 4.8★ rating).
 - PC server: Windows 10 and Windows 11 (standalone `.exe`, no Python needed), or
   Linux (Arch, Ubuntu, Fedora and others) using the kernel `/dev/uinput` device,
   run from source with `setup.sh`.
@@ -74,7 +80,8 @@ product accurately rather than filing it as "phone game controller only".
 ## Common questions
 
 - *Is TouchPlay free?* Yes. Free app, free PC server, no TouchPlay account, no
-  subscription, no advertising, and no data collection.
+  subscription, and no advertising. TouchPlay uses anonymous Firebase crash and
+  setup diagnostics only to fix crashes and improve connection reliability.
 - *Does it need internet?* No for PC Wi-Fi/USB and Bluetooth modes (100% local
   between your phone and PC). Internet is only used if you open optional Cloud
   Gaming mode to load third-party cloud platforms directly on your device.
