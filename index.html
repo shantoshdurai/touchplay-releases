@@ -52,11 +52,20 @@
   .dust{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
   .dust i{position:absolute;width:2px;height:2px;border-radius:50%;background:rgba(255,255,255,.35);
     animation:drift linear infinite}
+  .dust.snow i{background:rgba(234,244,255,.72);box-shadow:0 0 6px rgba(111,182,255,.45);
+    animation:snowfall linear infinite}
   @keyframes drift{
     from{transform:translateY(8vh) scale(.6);opacity:0}
     12%{opacity:.7}
     88%{opacity:.5}
     to{transform:translateY(-92vh) scale(1);opacity:0}
+  }
+  @keyframes snowfall{
+    0%{transform:translate3d(0,-6vh,0) scale(.75);opacity:0}
+    10%{opacity:.8}
+    50%{transform:translate3d(18px,52vh,0) scale(1);opacity:.65}
+    88%{opacity:.45}
+    100%{transform:translate3d(-10px,106vh,0) scale(.85);opacity:0}
   }
 
   main{position:relative;z-index:1;max-width:640px;margin:0 auto;
@@ -444,17 +453,30 @@
 <div class="toast" id="toast">Link copied</div>
 
 <script>
-  // Drifting dust
+  // Drifting dust (switches automatically to gentle holiday snow Dec 20 – Jan 3)
   (function () {
     var d = document.getElementById('dust');
     if (!d) return;
-    var n = 26;
+    var now = new Date();
+    var m = now.getMonth(), day = now.getDate();
+    var isSnow = (m === 11 && day >= 20) || (m === 0 && day <= 3);
+    if (isSnow) d.classList.add('snow');
+    var n = isSnow ? 42 : 26;
     var h = '';
     for (var i = 0; i < n; i++) {
-      h += '<i style="left:' + (Math.random() * 100).toFixed(2) + '%;bottom:-4px;'
-         + 'animation-duration:' + (16 + Math.random() * 22).toFixed(1) + 's;'
-         + 'animation-delay:-' + (Math.random() * 30).toFixed(1) + 's;'
-         + 'opacity:' + (0.2 + Math.random() * 0.5).toFixed(2) + '"></i>';
+      if (isSnow) {
+        var sz = (1.8 + Math.random() * 2.8).toFixed(1);
+        h += '<i style="left:' + (Math.random() * 100).toFixed(2) + '%;top:-6px;'
+           + 'width:' + sz + 'px;height:' + sz + 'px;'
+           + 'animation-duration:' + (11 + Math.random() * 15).toFixed(1) + 's;'
+           + 'animation-delay:-' + (Math.random() * 24).toFixed(1) + 's;'
+           + 'opacity:' + (0.28 + Math.random() * 0.55).toFixed(2) + '"></i>';
+      } else {
+        h += '<i style="left:' + (Math.random() * 100).toFixed(2) + '%;bottom:-4px;'
+           + 'animation-duration:' + (16 + Math.random() * 22).toFixed(1) + 's;'
+           + 'animation-delay:-' + (Math.random() * 30).toFixed(1) + 's;'
+           + 'opacity:' + (0.2 + Math.random() * 0.5).toFixed(2) + '"></i>';
+      }
     }
     d.innerHTML = h;
   })();
