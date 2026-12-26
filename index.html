@@ -181,6 +181,36 @@
     .rise{animation:none;opacity:1;transform:none}
     .dust{display:none}
   }
+  /* After the download starts: what Windows is about to show, drawn. */
+  .after{position:fixed;inset:0;z-index:20;display:none;overflow:auto;padding:28px 18px;
+    background:rgba(4,5,9,.90);text-align:left}
+  .after.show{display:flex}
+  .after .card{margin:auto;max-width:880px;width:100%;background:var(--card);
+    border:1px solid var(--line);border-radius:22px;padding:26px}
+  .after h2{margin:0 0 6px;font-size:22px;font-weight:300;color:var(--ink);
+    letter-spacing:0;text-transform:none}
+  .after .lead{margin:0 0 20px;color:var(--muted);font-size:14px;line-height:1.5}
+  .after .row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .after h3{margin:0 0 10px;font-size:14px;font-weight:600;color:var(--ink)}
+  .after h3 i{font-style:normal;color:var(--accent);margin-right:7px}
+  .after .note{margin:18px 0 0;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .after .note a{color:var(--accent)}
+  .after .done{margin-top:18px;border:0;border-radius:24px;padding:12px 24px;cursor:pointer;
+    font:600 14px 'Sora',sans-serif;background:var(--ink);color:#10141B}
+  .win{height:172px;border-radius:7px;padding:13px;display:flex;flex-direction:column;
+    align-items:flex-start;font-family:'Segoe UI',system-ui,sans-serif;font-size:11.5px;line-height:1.4}
+  .win.blue{background:#0A4A8F;color:#fff}
+  .win.blue strong{font-size:16px;font-weight:400;margin-bottom:6px}
+  .win.dl{background:#F4F5F7;color:#1d2430}
+  .win .btns{margin-top:auto;align-self:flex-end;display:flex;gap:8px}
+  .win .b{background:#fff;color:#0A4A8F;padding:5px 11px}
+  .win.dl .b{border:1px solid #c5cad3;border-radius:4px;color:#1d2430}
+  .win .hit{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px;
+    animation:hit 1.5s ease-in-out infinite}
+  .win.blue .hit{outline-color:#fff}
+  @keyframes hit{50%{outline-offset:6px}}
+  @media (max-width:760px){.after .row{grid-template-columns:1fr}.win{height:150px}}
+  @media (prefers-reduced-motion:reduce){.win .hit{animation:none}}
 </style>
     <script type="application/ld+json">
     [
@@ -192,7 +222,7 @@
         "applicationCategory": "GameApplication",
         "applicationSubCategory": "Cloud & PC virtual gamepad and remote controller",
         "operatingSystem": "Android, Windows 10, Windows 11, Linux",
-        "softwareVersion": "1.9.7",
+        "softwareVersion": "2.0.0",
         "url": "https://shantoshdurai.github.io/touchplay-releases/",
         "image": "https://shantoshdurai.github.io/touchplay-releases/assets/hero-cloud-pc.jpg",
         "screenshot": [
@@ -313,7 +343,7 @@
   <!-- Windows Action Container -->
   <div id="box-win" class="rise" style="animation-delay:.34s">
     <div class="cta">
-      <a class="pill"
+      <a class="pill" onclick="afterDownload()"
          href="https://github.com/shantoshdurai/touchplay-releases/releases/latest/download/TouchPlay.exe">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
              stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -452,6 +482,38 @@
 
 <div class="toast" id="toast">Link copied</div>
 
+<div class="after" id="after" role="dialog" aria-modal="true" aria-labelledby="after-title">
+  <div class="card">
+    <h2 id="after-title">TouchPlay.exe is downloading</h2>
+    <p class="lead">Windows warns about new apps it does not know yet. This is what you will see and where to click.</p>
+    <div class="row">
+      <div>
+        <h3><i>1</i>Keep the file, if asked</h3>
+        <div class="win dl"><b>TouchPlay.exe</b><span>isn't commonly downloaded.</span>
+          <div class="btns"><span class="b">Delete</span><span class="b hit">Keep</span></div></div>
+      </div>
+      <div>
+        <h3><i>2</i>Open it, click More info</h3>
+        <div class="win blue"><strong>Windows protected your PC</strong>
+          <span style="margin-bottom:9px">Microsoft Defender SmartScreen prevented an unrecognized app from starting.</span>
+          <u class="hit">More info</u>
+          <div class="btns"><span class="b">Don't run</span></div></div>
+      </div>
+      <div>
+        <h3><i>3</i>Run anyway, then Yes</h3>
+        <div class="win blue"><strong>Windows protected your PC</strong>
+          <span>App: TouchPlay.exe<br>Publisher: Unknown publisher</span>
+          <div class="btns"><span class="b hit">Run anyway</span><span class="b">Don't run</span></div></div>
+      </div>
+    </div>
+    <p class="note">The last question, about allowing changes, is there because the virtual gamepad needs
+      administrator rights. Only do this for the file from this page. You can check it first: compare its
+      checksum on <a href="https://github.com/shantoshdurai/touchplay-releases/releases/latest">GitHub Releases</a>
+      or scan it with your antivirus. Then open TouchPlay on your phone. It finds this PC by itself.</p>
+    <button class="done" onclick="closeAfter()">Got it</button>
+  </div>
+</div>
+
 <script>
   // Drifting dust (switches automatically to gentle holiday snow Dec 20 – Jan 3)
   (function () {
@@ -512,6 +574,17 @@
       setOS('win');
     }
   })();
+
+  // The download itself is a plain link and works without any of this.
+  function afterDownload() {
+    var box = document.getElementById('after');
+    // On a phone the file is no use, and there is no Windows to explain.
+    if (/android|iphone|ipad/i.test(navigator.userAgent)) return;
+    box.classList.add('show');
+    box.querySelector('.done').focus();
+  }
+  function closeAfter() { document.getElementById('after').classList.remove('show'); }
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAfter(); });
 
   function showToast(msg) {
     var toast = document.getElementById('toast');
