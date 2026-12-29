@@ -67,7 +67,7 @@ Pair directly over Bluetooth HID (Android 9+):
 
 | Platform | Download & Run | Highlights |
 | :--- | :--- | :--- |
-| **🪟 Windows (10 / 11)** | Download and run [**TouchPlay.exe**](https://github.com/shantoshdurai/touchplay-releases/releases/latest/download/TouchPlay.exe) | Portable `.exe`, bundled ViGEmBus driver, dark GUI window, drag-and-drop file transfer, system tray |
+| **🪟 Windows (10 / 11)** | [**Get it from Microsoft Store**](https://apps.microsoft.com/detail/9NJZ8CDSCXWG), or run [**TouchPlay.exe**](https://github.com/shantoshdurai/touchplay-releases/releases/latest/download/TouchPlay.exe) | Updates itself, ViGEmBus driver inside the `.exe` (the Store version guides you to it), dark GUI window, drag-and-drop file transfer, system tray |
 | **🐧 Linux (Arch / Ubuntu / Fedora / Omarchy)** | Download [**touchplay-linux-source.tar.gz**](https://github.com/shantoshdurai/touchplay-releases/releases/latest/download/touchplay-linux-source.tar.gz), extract, run `./setup.sh` then `./TouchPlay-Server.sh` | Native kernel `/dev/uinput` evdev (zero driver install), Wayland (`grim`) & X11 capture, Rich TUI dashboard, `touchplay-send` CLI |
 
 > **Windows browser warning or SmartScreen?** Chrome, Edge, and Windows SmartScreen often flag unsigned indie `.exe` builds. Click **Keep / Keep anyway** in your browser, then **More info → Run anyway** in SmartScreen. If the virtual gamepad doesn't activate after the first ViGEmBus install, **restart your PC once** (on Windows 11, also check **Windows Security → Device security → Core isolation** if Memory Integrity blocks ViGEmBus).

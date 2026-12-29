@@ -232,7 +232,7 @@
           "https://shantoshdurai.github.io/touchplay-releases/assets/layout-editor.jpg",
           "https://shantoshdurai.github.io/touchplay-releases/assets/haptics-mirror.jpg"
         ],
-        "downloadUrl": "https://github.com/shantoshdurai/touchplay-releases/releases/latest/download/TouchPlay.exe",
+        "downloadUrl": "https://apps.microsoft.com/detail/9NJZ8CDSCXWG",
         "installUrl": "https://play.google.com/store/apps/details?id=com.touchplay.app",
         "isAccessibleForFree": true,
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -331,7 +331,7 @@
 
   <p class="sub rise" style="animation-delay:.22s">
     Cloud &amp; PC controller for Android &mdash; wireless gamepad, trackpad, and second screen.
-    Free native PC server for Windows and Linux.
+    Free PC app for Windows and Linux.
   </p>
 
   <!-- OS Segmented Switcher -->
@@ -343,13 +343,11 @@
   <!-- Windows Action Container -->
   <div id="box-win" class="rise" style="animation-delay:.34s">
     <div class="cta">
-      <a class="pill" onclick="afterDownload()"
-         href="https://github.com/shantoshdurai/touchplay-releases/releases/latest/download/TouchPlay.exe">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-             stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 21h16"/>
+      <a class="pill" href="https://apps.microsoft.com/detail/9NJZ8CDSCXWG?cid=website" target="_blank" rel="noopener">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M2 2h9.5v9.5H2zM12.5 2H22v9.5h-9.5zM2 12.5h9.5V22H2zM12.5 12.5H22V22h-9.5z"/>
         </svg>
-        Download for Windows (64-bit)
+        Get it from Microsoft Store
       </a>
       <button class="ghost" onclick="sharePage()" title="Share download link" aria-label="Share download link">
         <svg class="copyicon" width="17" height="17" viewBox="0 0 24 24" fill="none"
@@ -359,14 +357,17 @@
         </svg>
       </button>
     </div>
-    <div class="meta" id="meta-win">Windows 10 &amp; 11 &middot; about 60 MB &middot; Standalone .exe</div>
+    <div class="meta">Windows 10 &amp; 11 &middot; free &middot; or open Microsoft Store and search <b>TouchPlay</b></div>
+    <div class="meta" id="meta-win">Without the Store:
+      <a style="color:var(--ink)" onclick="afterDownload()" href="https://github.com/shantoshdurai/touchplay-releases/releases/latest/download/TouchPlay.exe">download TouchPlay.exe</a><span id="exe-info"> (about 60 MB)</span></div>
 
     <section class="steps">
       <h2>How to run on Windows</h2>
-      <div class="step"><span>1</span><p><b>Browser blocked the download?</b> Chrome &amp; Edge flag new unsigned indie <code>.exe</code> files. Click the download arrow &rarr; <b>Keep</b> (or <b>Keep anyway</b>) to save <b>TouchPlay.exe</b>.</p></div>
-      <div class="step"><span>2</span><p>Run <b>TouchPlay.exe</b> (portable, no installer; ViGEmBus bundled). If Windows SmartScreen appears, click <b>More info</b> &rarr; <b>Run anyway</b>.</p></div>
-      <div class="step"><span>3</span><p>Open TouchPlay on your phone &mdash; it finds your PC automatically over Wi-Fi or USB!</p></div>
-      <div class="step"><span>?</span><p><b>Gamepad still not responding after driver install?</b> Restart your PC once. On Windows 11, if ViGEmBus is still blocked, open <b>Windows Security &rarr; Device security &rarr; Core isolation</b> and check Memory integrity, or verify release checksums on <a href="https://github.com/shantoshdurai/touchplay-releases/releases/latest" style="color:var(--accent)">GitHub Releases</a>.</p></div>
+      <div class="step"><span>1</span><p>Install <b>TouchPlay</b> from Microsoft Store and open it. The Store keeps it up to date.</p></div>
+      <div class="step"><span>2</span><p>The gamepad needs the free <b>ViGEmBus</b> driver once. If it is missing, TouchPlay shows <b>Get the driver</b> and the steps. Mouse, keyboard, screen mirroring and files work without it.</p></div>
+      <div class="step"><span>3</span><p>Open TouchPlay on your phone. It finds your PC by itself over Wi-Fi or USB.</p></div>
+      <div class="step"><span>?</span><p><b>Using TouchPlay.exe instead?</b> The driver is already inside. Your browser may ask to <b>Keep</b> the file, and Windows may show a warning for new apps: click <b>More info</b> &rarr; <b>Run anyway</b>.</p></div>
+      <div class="step"><span>?</span><p><b>Gamepad not responding after the driver install?</b> Restart your PC once.</p></div>
     </section>
   </div>
 
@@ -417,9 +418,9 @@
       <div class="diff-col">
         <h3>🪟 Windows</h3>
         <ul>
-          <li><b>Standalone:</b> Single portable <code>.exe</code> file</li>
+          <li><b>Install:</b> Microsoft Store, or one portable <code>.exe</code></li>
           <li><b>GUI:</b> Rounded window, tray icon &amp; drag-drop</li>
-          <li><b>Driver:</b> Bundled ViGEmBus (Xbox 360 &amp; DS4)</li>
+          <li><b>Driver:</b> ViGEmBus (Xbox 360 &amp; DS4), inside the <code>.exe</code></li>
           <li><b>Mirror:</b> DirectX Desktop Duplication (DXGI)</li>
           <li><b>2nd Screen:</b> Bundled virtual display &mdash; Windows 10. Windows 11 needs a signed IDD driver</li>
           <li><b>Drop:</b> <code>Downloads\TouchPlay</code></li>
@@ -460,7 +461,7 @@
           <p>Yes. Alongside PC Wi-Fi/USB and Bluetooth modes, TouchPlay includes an optional Cloud Gaming mode that opens supported cloud gaming websites directly in Android's browser with your custom controller layouts and rumble. Your sign-in stays directly between you and that platform &mdash; TouchPlay never sees or stores your login.</p></details>
 
         <details><summary>Is TouchPlay free, and does it collect my data?</summary>
-          <p>TouchPlay is free with no TouchPlay account, no ads, and no tracking. PC and Bluetooth modes run 100% locally between your phone and your PC, and optional Cloud Gaming connects directly to official cloud websites on your device with no TouchPlay server in between.</p></details>
+          <p>TouchPlay is free, with no account and no ads. It only counts anonymous usage, described in the <a href="privacy-policy/" style="color:var(--accent)">privacy policy</a>. PC and Bluetooth modes run 100% locally between your phone and your PC, and optional Cloud Gaming connects directly to official cloud websites on your device with no TouchPlay server in between.</p></details>
 
         <details><summary>Can I build my own controller layout?</summary>
           <p>Yes. The built-in editor lets you add, drag, resize, rename and delete any button, stick, trigger, D-pad or mouse pad, bind each one to a gamepad button, keyboard key or mouse action, and save it as your own layout. Layouts can be shared as a text code.</p></details>
@@ -623,12 +624,11 @@
   fetch('https://api.github.com/repos/shantoshdurai/touchplay-releases/releases/latest')
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (j) {
-      var meta = document.getElementById('meta-win');
+      var meta = document.getElementById('exe-info');
       if (!j || !meta) return;
       var exe = (j.assets || []).filter(function (a) { return /\.exe$/i.test(a.name); })[0];
       var mb = exe ? Math.round(exe.size / 1048576) : null;
-      meta.innerHTML = 'Windows 10 &amp; 11 &middot; ' + (mb ? mb + ' MB' : 'about 60 MB')
-        + (j.tag_name ? ' &middot; ' + j.tag_name : '') + ' &middot; Standalone .exe';
+      meta.textContent = ' (' + (mb ? mb + ' MB' : 'about 60 MB') + (j.tag_name ? ', ' + j.tag_name : '') + ')';
     })
     .catch(function () {});
 </script>
