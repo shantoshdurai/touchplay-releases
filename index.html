@@ -25,12 +25,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#07070C;
-    --card:#10131B;
-    --ink:#E9EDF4;
-    --accent:#6FB6FF;
-    --muted:rgba(233,237,244,.55);
-    --faint:rgba(233,237,244,.34);
+    --bg:#08080A;
+    --card:#131315;
+    --ink:#EDEDEF;
+    --accent:#F2F2F4;
+    --muted:rgba(237,237,239,.55);
+    --faint:rgba(237,237,239,.34);
     --line:rgba(255,255,255,.10);
   }
   *{box-sizing:border-box}
@@ -47,12 +47,12 @@
   /* Ambience - the app's soft glow and drifting dust, in CSS. */
   .glow{position:fixed;inset:0;pointer-events:none;z-index:0}
   .glow::before,.glow::after{content:'';position:absolute;border-radius:50%;filter:blur(90px)}
-  .glow::before{width:60vw;height:60vw;left:-18vw;top:-22vw;background:rgba(111,182,255,.13)}
-  .glow::after{width:48vw;height:48vw;right:-16vw;bottom:-20vw;background:rgba(111,182,255,.07)}
+  .glow::before{width:60vw;height:60vw;left:-18vw;top:-22vw;background:rgba(235,235,237,.13)}
+  .glow::after{width:48vw;height:48vw;right:-16vw;bottom:-20vw;background:rgba(235,235,237,.07)}
   .dust{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
   .dust i{position:absolute;width:2px;height:2px;border-radius:50%;background:rgba(255,255,255,.35);
     animation:drift linear infinite}
-  .dust.snow i{background:rgba(234,244,255,.72);box-shadow:0 0 6px rgba(111,182,255,.45);
+  .dust.snow i{background:rgba(242,242,244,.72);box-shadow:0 0 6px rgba(235,235,237,.45);
     animation:snowfall linear infinite}
   @keyframes drift{
     from{transform:translateY(8vh) scale(.6);opacity:0}
@@ -88,13 +88,13 @@
   .os-tab{background:transparent;border:0;color:var(--muted);font-family:inherit;
     font-size:13px;font-weight:500;padding:8px 22px;border-radius:24px;cursor:pointer;
     transition:background .2s,color .2s}
-  .os-tab.active{background:var(--accent);color:#07070C;font-weight:600}
+  .os-tab.active{background:var(--accent);color:#08080A;font-weight:600}
 
   .cta{display:flex;align-items:center;justify-content:center;gap:10px}
 
   /* Quiet at rest, brighter on press */
   .pill{display:inline-flex;align-items:center;gap:10px;
-    background:#E9EDF4;color:#10141B;text-decoration:none;
+    background:#EDEDEF;color:#141416;text-decoration:none;
     font-family:inherit;font-weight:600;font-size:15px;letter-spacing:.1px;
     padding:13px 26px;border-radius:30px;border:0;cursor:pointer;
     box-shadow:0 0 16px rgba(255,255,255,.10),0 6px 18px rgba(0,0,0,.45);
@@ -112,7 +112,7 @@
   .code-copy{background:rgba(255,255,255,.07);border:1px solid var(--line);
     border-radius:8px;color:var(--accent);padding:6px 12px;font-size:11.5px;
     cursor:pointer;font-family:'Sora',sans-serif;font-weight:500;transition:all .2s}
-  .code-copy:hover{background:var(--accent);color:#07070C}
+  .code-copy:hover{background:var(--accent);color:#08080A}
 
   /* Sending the page to the machine that can actually use it. */
   .ghost{width:46px;height:46px;flex:none;border-radius:50%;cursor:pointer;
@@ -133,7 +133,7 @@
     color:var(--faint);margin:0 0 18px}
   .step{display:flex;gap:14px;margin-bottom:16px}
   .step span{flex:none;width:22px;height:22px;border-radius:50%;
-    border:1px solid var(--accent);background:rgba(111,182,255,.13);color:var(--accent);
+    border:1px solid var(--accent);background:rgba(235,235,237,.13);color:var(--accent);
     font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center}
   .step p{margin:2px 0 0;font-size:13px;line-height:1.6;color:var(--muted)}
   .step p b{color:var(--ink);font-weight:500}
@@ -159,7 +159,7 @@
 
   .toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,14px);
     z-index:3;padding:10px 18px;border-radius:22px;
-    background:rgba(20,22,31,.92);border:1px solid var(--line);
+    background:rgba(22,22,24,.92);border:1px solid var(--line);
     font-size:12.5px;color:var(--ink);letter-spacing:.2px;
     opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
   .toast.show{opacity:1;transform:translate(-50%,0)}
@@ -183,7 +183,7 @@
   }
   /* After the download starts: what Windows is about to show, drawn. */
   .after{position:fixed;inset:0;z-index:20;display:none;overflow:auto;padding:28px 18px;
-    background:rgba(4,5,9,.90);text-align:left}
+    background:rgba(5,5,7,.90);text-align:left}
   .after.show{display:flex}
   .after .card{margin:auto;max-width:880px;width:100%;background:var(--card);
     border:1px solid var(--line);border-radius:22px;padding:26px}
@@ -196,15 +196,15 @@
   .after .note{margin:18px 0 0;color:var(--muted);font-size:12.5px;line-height:1.55}
   .after .note a{color:var(--accent)}
   .after .done{margin-top:18px;border:0;border-radius:24px;padding:12px 24px;cursor:pointer;
-    font:600 14px 'Sora',sans-serif;background:var(--ink);color:#10141B}
+    font:600 14px 'Sora',sans-serif;background:var(--ink);color:#141416}
   .win{height:172px;border-radius:7px;padding:13px;display:flex;flex-direction:column;
     align-items:flex-start;font-family:'Segoe UI',system-ui,sans-serif;font-size:11.5px;line-height:1.4}
-  .win.blue{background:#0A4A8F;color:#fff}
+  .win.blue{background:#3F3F41;color:#fff}
   .win.blue strong{font-size:16px;font-weight:400;margin-bottom:6px}
-  .win.dl{background:#F4F5F7;color:#1d2430}
+  .win.dl{background:#F4F5F7;color:#232325}
   .win .btns{margin-top:auto;align-self:flex-end;display:flex;gap:8px}
-  .win .b{background:#fff;color:#0A4A8F;padding:5px 11px}
-  .win.dl .b{border:1px solid #c5cad3;border-radius:4px;color:#1d2430}
+  .win .b{background:#fff;color:#3F3F41;padding:5px 11px}
+  .win.dl .b{border:1px solid #CACACC;border-radius:4px;color:#232325}
   .win .hit{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px;
     animation:hit 1.5s ease-in-out infinite}
   .win.blue .hit{outline-color:#fff}
@@ -336,8 +336,8 @@
 
   <!-- OS Segmented Switcher -->
   <div class="os-switch rise" style="animation-delay:.28s">
-    <button class="os-tab active" id="tab-win" onclick="setOS('win')">🪟 Windows</button>
-    <button class="os-tab" id="tab-linux" onclick="setOS('linux')">🐧 Linux</button>
+    <button class="os-tab active" id="tab-win" onclick="setOS('win')">Windows</button>
+    <button class="os-tab" id="tab-linux" onclick="setOS('linux')">Linux</button>
   </div>
 
   <!-- Windows Action Container -->
@@ -400,7 +400,7 @@
   <!-- Android: the app ships only through Google Play -->
   <section class="rise" style="animation-delay:.38s;margin-top:34px;text-align:center">
     <h2 style="font-size:15px;font-weight:600;margin:0 0 6px">The phone app</h2>
-    <p class="sub" style="font-size:12.5px;margin:0 0 14px">
+    <p class="sub" style="font-size:12.5px;margin:0 auto 14px">
       Cloud &amp; PC controller on Google Play &mdash; play over Wi-Fi/USB, direct Bluetooth, or optional Cloud Gaming mode with no PC required.
     </p>
     <a class="pill" href="https://play.google.com/store/apps/details?id=com.touchplay.app"
