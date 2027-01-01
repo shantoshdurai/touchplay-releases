@@ -75,7 +75,7 @@
 
     <header>
       <h1>TouchPlay &mdash; Privacy Policy</h1>
-      <span>Last updated: December 28, 2026</span>
+      <span>Last updated: January 1, 2027</span>
     </header>
 
     <p>Santosh Durai built the TouchPlay app as a free app. This service is provided at no cost and is intended for use as is. This page informs visitors about policies regarding the collection, use, and disclosure of personal information when using TouchPlay.</p>
@@ -96,14 +96,24 @@
     <h2>Anonymous Diagnostics &amp; Analytics</h2>
     <p>To detect setup drop-offs, fix bugs, and prevent crashes, TouchPlay uses <strong>Google Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong>. This collects anonymous, non-personal app diagnostics only:</p>
     <ul>
-      <li><strong>App interactions (anonymous)</strong> &mdash; which mode or feature was opened (PC, Bluetooth, Cloud, Gyro, layouts) and whether setup/connection succeeded or timed out.</li>
+      <li><strong>App interactions (anonymous)</strong> &mdash; which mode or feature was opened (PC, Bluetooth, Cloud, Gyro, layouts) and for how long, whether the PC link or a help link was used, and whether setup/connection succeeded or timed out.</li>
       <li><strong>Diagnostics &amp; performance</strong> &mdash; connection type (Wi-Fi, USB, Bluetooth), latency brackets, and app performance metrics.</li>
-      <li><strong>Crash logs</strong> &mdash; crash stack traces and basic device model / Android OS version so we can fix crashes.</li>
+      <li><strong>Crash logs</strong> &mdash; crash stack traces and basic device model / Android OS version, used to fix crashes.</li>
+      <li><strong>What comes with each event</strong> &mdash; the app version, phone model, Android version, language, a random number made for that installation, and a rough area (country and city) that Google Analytics works out from the IP address. Google also counts when the app is installed, opened, updated, or removed.</li>
     </ul>
+    <p>Android versions newer than 2.0.2 also count:</p>
+    <ul>
+      <li><strong>Screens</strong> &mdash; how long each screen is open, which screen comes next, and where the app was closed.</li>
+      <li><strong>Buttons during the first setup</strong> &mdash; which of TouchPlay's own buttons are tapped until the setup is done. Typed text, PC names, and addresses are never included, and nothing is counted this way during a game.</li>
+      <li><strong>Progress</strong> &mdash; which achievements and levels are reached, and that the profile was opened. The playtime itself stays on the phone.</li>
+      <li><strong>Feedback questions</strong> &mdash; the answers picked in the optional questions. There is no text field, every question can be skipped, and answers given before stopping still count.</li>
+      <li><strong>Setup reminder</strong> &mdash; that the optional PC setup reminder was set or opened.</li>
+    </ul>
+    <p>These counts show where the setup is hard and what to improve next.</p>
     <p>All diagnostic data is encrypted in transit, is <strong>not</strong> linked to your personal identity, and is never sold or used for advertising. TouchPlay does not require an account, so no personal profile is created.</p>
 
     <div class="note">
-      PC &amp; Bluetooth gameplay, screen streams, camera frames, and transferred files stay 100% local between your phone and your PC. Anonymous Firebase Analytics &amp; Crashlytics diagnostics are used solely to fix crashes and improve connection reliability &mdash; never for ads or tracking across apps.
+      PC &amp; Bluetooth gameplay, screen streams, camera frames, and transferred files stay 100% local between your phone and your PC. Anonymous Firebase Analytics &amp; Crashlytics diagnostics are used solely to fix crashes and improve TouchPlay &mdash; never for ads or tracking across apps.
     </div>
 
     <h2>TouchPlay for Windows: Anonymous Usage Counts</h2>
@@ -129,7 +139,7 @@
     <h2>Data We Do NOT Collect</h2>
     <ul>
       <li>No email address, phone number, passwords, or account information</li>
-      <li>No location data (Bluetooth scanning is declared with <code>neverForLocation</code> and is never used to derive physical location)</li>
+      <li>No GPS or precise location (only the rough area named above; Bluetooth scanning is declared with <code>neverForLocation</code> and is never used to derive physical location)</li>
       <li>No microphone access &mdash; the camera is used only for Virtual Cam, and only while you have that feature switched on</li>
       <li>No contacts</li>
       <li>No files are read except the ones you explicitly pick to send, or save the ones you receive</li>
@@ -138,7 +148,7 @@
     </ul>
 
     <h2>Local Network &amp; Security</h2>
-    <p>In Bluetooth mode, TouchPlay uses standard encrypted Android Bluetooth HID pairing directly with your PC. In Wi-Fi / USB mode, TouchPlay communicates with your PC server over your local network without application-level encryption. Only use Wi-Fi mode on a private, trusted network &mdash; not on public Wi-Fi. We are not responsible for any data interception on networks you choose to use.</p>
+    <p>In Bluetooth mode, TouchPlay uses standard encrypted Android Bluetooth HID pairing directly with your PC. In Wi-Fi / USB mode, TouchPlay communicates with your PC server over your local network without application-level encryption. Only use Wi-Fi mode on a private, trusted network &mdash; not on public Wi-Fi. Santosh Durai is not responsible for any data interception on networks you choose to use.</p>
 
     <h2>Permissions Used</h2>
     <p>Every permission below exists to make one of TouchPlay's features work. None of
@@ -152,14 +162,15 @@
       <li><strong>BLUETOOTH_SCAN (neverForLocation), BLUETOOTH_CONNECT, BLUETOOTH_ADVERTISE</strong> (and legacy BLUETOOTH / BLUETOOTH_ADMIN on Android 11 and below) &mdash; powers direct <em>Bluetooth controller mode</em> (no PC app required). Used only when you actively scan for, pair with, or play on your own PC as a Bluetooth HID gamepad, mouse, and keyboard. No background scanning or location tracking ever occurs.</li>
       <li><strong>FOREGROUND_SERVICE, FOREGROUND_SERVICE_CONNECTED_DEVICE</strong> &mdash; keeps the active Bluetooth HID controller profile connected while pairing and playing so Android does not drop the controller during system pairing prompts or brief screen switches. Stops as soon as you disconnect or switch back to Wi-Fi.</li>
       <li><strong>FOREGROUND_SERVICE_MEDIA_PROJECTION</strong> &mdash; required by Android for <em>Projector</em> (screen cast) to keep capturing while the app is in the background. The capture is of your own screen, sent only to your own PC.</li>
-      <li><strong>POST_NOTIFICATIONS</strong> (Android 13+) &mdash; shows the silent, unavoidable ongoing notification Android requires while <em>Bluetooth controller mode</em> or <em>Projector</em> is active. TouchPlay sends no marketing, promotional, or scheduled notifications.</li>
+      <li><strong>POST_NOTIFICATIONS</strong> (Android 13+) &mdash; shows the silent, unavoidable ongoing notification Android requires while <em>Bluetooth controller mode</em> or <em>Projector</em> is active. Android versions newer than 2.0.2 also use it for one optional PC setup reminder, only if you ask for it and at the time you pick. TouchPlay sends no marketing or promotional notifications.</li>
       <li><strong>WRITE_EXTERNAL_STORAGE</strong> (Android 9 and older only) &mdash; save files you receive from your PC into your Downloads folder. Newer Android versions use scoped storage and do not need it.</li>
     </ul>
 
     <div class="note">
-      TouchPlay does not request permission to send you notifications for news,
-      offers, or reminders. When a new version of the app is available, you find out
-      from a small banner inside the app the next time you open it &mdash; that check
+      TouchPlay does not request permission to send you notifications for news or
+      offers. The only reminder is the one you can set yourself for the PC setup: it
+      comes once and is never repeated. When a new version of the app is available, you find out
+      from a message inside the app the next time you open it &mdash; that check
       talks only to Google Play, and needs no notification permission.
     </div>
 
@@ -169,15 +180,15 @@
     <p>If you choose to use optional Cloud Gaming mode, you connect directly to the third-party cloud gaming website you select (such as Microsoft Xbox Cloud Gaming, NVIDIA GeForce NOW, or Amazon Luna). Those websites operate independently under their own privacy policies; TouchPlay receives no data from them.</p>
 
     <h2>Children's Privacy</h2>
-    <p>TouchPlay does not knowingly collect personal information from children under 13. If you believe a child has provided personal information through the app, please contact us and we will delete it immediately.</p>
+    <p>TouchPlay does not knowingly collect personal information from children under 13. If you believe a child has provided personal information through the app, please write to the address below and it will be deleted immediately.</p>
 
     <h2>Changes to This Policy</h2>
     <p>This privacy policy may be updated from time to time. Changes will be posted on this page with an updated date.</p>
 
     <h2>Contact</h2>
-    <p>Questions or concerns? Contact us at <a href="mailto:shantoshdurai@gmail.com">shantoshdurai@gmail.com</a>.</p>
+    <p>Questions or concerns? Write to <a href="mailto:shantoshdurai@gmail.com">shantoshdurai@gmail.com</a>.</p>
 
-    <footer>&copy; 2026 Santosh Durai &middot; TouchPlay</footer>
+    <footer>&copy; 2027 Santosh Durai &middot; TouchPlay</footer>
 
   </body>
 </html>
